@@ -1,0 +1,1044 @@
+{
+  "kpis": {
+    "total_spend": 250071.36,
+    "avg_daily_spend": 2778.57,
+    "projected_monthly": 83357.12,
+    "num_days": 90,
+    "num_services": 6,
+    "num_projects": 6,
+    "anomaly_count": 3
+  },
+  "insights": [
+    "Compute Engine is the single largest cost driver at $128,457 (51.4% of total spend). Prioritize rightsizing or committed-use discounts here for the biggest impact.",
+    "Project 'ml-training' (Data Science team) accounts for $53,853 \u2014 the highest of any project. Recommend a cost review with the Data Science team.",
+    "Detected 3 spend anomaly day(s) exceeding 2\u03c3 above the mean: 2026-05-15, 2026-06-18, 2026-06-23. Investigate these for runaway jobs or misconfigured resources.",
+    "$9,667 in credits/discounts were captured across all services. Verify all eligible workloads are enrolled in sustained-use and committed-use discounts.",
+    "7-day average daily spend has increased 39% over the period ($2,521 \u2192 $3,499). Trending up \u2014 set a budget alert."
+  ],
+  "daily_spend": [
+    {
+      "usage_date": "2026-03-27",
+      "net_cost": 3415.44
+    },
+    {
+      "usage_date": "2026-03-28",
+      "net_cost": 2058.47
+    },
+    {
+      "usage_date": "2026-03-29",
+      "net_cost": 2279.18
+    },
+    {
+      "usage_date": "2026-03-30",
+      "net_cost": 2779.71
+    },
+    {
+      "usage_date": "2026-03-31",
+      "net_cost": 2600.72
+    },
+    {
+      "usage_date": "2026-04-01",
+      "net_cost": 2444.13
+    },
+    {
+      "usage_date": "2026-04-02",
+      "net_cost": 2070.07
+    },
+    {
+      "usage_date": "2026-04-03",
+      "net_cost": 3016.3
+    },
+    {
+      "usage_date": "2026-04-04",
+      "net_cost": 1266.49
+    },
+    {
+      "usage_date": "2026-04-05",
+      "net_cost": 2590.83
+    },
+    {
+      "usage_date": "2026-04-06",
+      "net_cost": 2275.23
+    },
+    {
+      "usage_date": "2026-04-07",
+      "net_cost": 2259.45
+    },
+    {
+      "usage_date": "2026-04-08",
+      "net_cost": 2832.91
+    },
+    {
+      "usage_date": "2026-04-09",
+      "net_cost": 2905.31
+    },
+    {
+      "usage_date": "2026-04-10",
+      "net_cost": 2394.63
+    },
+    {
+      "usage_date": "2026-04-11",
+      "net_cost": 2194.6
+    },
+    {
+      "usage_date": "2026-04-12",
+      "net_cost": 2489.84
+    },
+    {
+      "usage_date": "2026-04-13",
+      "net_cost": 2710.83
+    },
+    {
+      "usage_date": "2026-04-14",
+      "net_cost": 2734.12
+    },
+    {
+      "usage_date": "2026-04-15",
+      "net_cost": 2629.38
+    },
+    {
+      "usage_date": "2026-04-16",
+      "net_cost": 2833.64
+    },
+    {
+      "usage_date": "2026-04-17",
+      "net_cost": 3307.52
+    },
+    {
+      "usage_date": "2026-04-18",
+      "net_cost": 2069.01
+    },
+    {
+      "usage_date": "2026-04-19",
+      "net_cost": 2353.8
+    },
+    {
+      "usage_date": "2026-04-20",
+      "net_cost": 2360.03
+    },
+    {
+      "usage_date": "2026-04-21",
+      "net_cost": 2682.22
+    },
+    {
+      "usage_date": "2026-04-22",
+      "net_cost": 2437.29
+    },
+    {
+      "usage_date": "2026-04-23",
+      "net_cost": 3979.96
+    },
+    {
+      "usage_date": "2026-04-24",
+      "net_cost": 2099.88
+    },
+    {
+      "usage_date": "2026-04-25",
+      "net_cost": 2571.43
+    },
+    {
+      "usage_date": "2026-04-26",
+      "net_cost": 2686.25
+    },
+    {
+      "usage_date": "2026-04-27",
+      "net_cost": 2492.01
+    },
+    {
+      "usage_date": "2026-04-28",
+      "net_cost": 2119.57
+    },
+    {
+      "usage_date": "2026-04-29",
+      "net_cost": 3911.65
+    },
+    {
+      "usage_date": "2026-04-30",
+      "net_cost": 2175.96
+    },
+    {
+      "usage_date": "2026-05-01",
+      "net_cost": 1882.54
+    },
+    {
+      "usage_date": "2026-05-02",
+      "net_cost": 1733.54
+    },
+    {
+      "usage_date": "2026-05-03",
+      "net_cost": 1536.12
+    },
+    {
+      "usage_date": "2026-05-04",
+      "net_cost": 2950.97
+    },
+    {
+      "usage_date": "2026-05-05",
+      "net_cost": 1509.53
+    },
+    {
+      "usage_date": "2026-05-06",
+      "net_cost": 2682.36
+    },
+    {
+      "usage_date": "2026-05-07",
+      "net_cost": 2890.24
+    },
+    {
+      "usage_date": "2026-05-08",
+      "net_cost": 1623.79
+    },
+    {
+      "usage_date": "2026-05-09",
+      "net_cost": 1718.29
+    },
+    {
+      "usage_date": "2026-05-10",
+      "net_cost": 2139.0
+    },
+    {
+      "usage_date": "2026-05-11",
+      "net_cost": 2618.0
+    },
+    {
+      "usage_date": "2026-05-12",
+      "net_cost": 2769.39
+    },
+    {
+      "usage_date": "2026-05-13",
+      "net_cost": 3759.26
+    },
+    {
+      "usage_date": "2026-05-14",
+      "net_cost": 2919.93
+    },
+    {
+      "usage_date": "2026-05-15",
+      "net_cost": 4635.64
+    },
+    {
+      "usage_date": "2026-05-16",
+      "net_cost": 3884.28
+    },
+    {
+      "usage_date": "2026-05-17",
+      "net_cost": 2233.16
+    },
+    {
+      "usage_date": "2026-05-18",
+      "net_cost": 3415.39
+    },
+    {
+      "usage_date": "2026-05-19",
+      "net_cost": 4082.74
+    },
+    {
+      "usage_date": "2026-05-20",
+      "net_cost": 3333.6
+    },
+    {
+      "usage_date": "2026-05-21",
+      "net_cost": 2615.2
+    },
+    {
+      "usage_date": "2026-05-22",
+      "net_cost": 1747.63
+    },
+    {
+      "usage_date": "2026-05-23",
+      "net_cost": 2015.11
+    },
+    {
+      "usage_date": "2026-05-24",
+      "net_cost": 1663.56
+    },
+    {
+      "usage_date": "2026-05-25",
+      "net_cost": 2827.94
+    },
+    {
+      "usage_date": "2026-05-26",
+      "net_cost": 3485.21
+    },
+    {
+      "usage_date": "2026-05-27",
+      "net_cost": 2815.43
+    },
+    {
+      "usage_date": "2026-05-28",
+      "net_cost": 3711.41
+    },
+    {
+      "usage_date": "2026-05-29",
+      "net_cost": 2875.79
+    },
+    {
+      "usage_date": "2026-05-30",
+      "net_cost": 2544.73
+    },
+    {
+      "usage_date": "2026-05-31",
+      "net_cost": 1820.92
+    },
+    {
+      "usage_date": "2026-06-01",
+      "net_cost": 3264.8
+    },
+    {
+      "usage_date": "2026-06-02",
+      "net_cost": 3794.86
+    },
+    {
+      "usage_date": "2026-06-03",
+      "net_cost": 3232.09
+    },
+    {
+      "usage_date": "2026-06-04",
+      "net_cost": 3324.0
+    },
+    {
+      "usage_date": "2026-06-05",
+      "net_cost": 3131.35
+    },
+    {
+      "usage_date": "2026-06-06",
+      "net_cost": 2810.78
+    },
+    {
+      "usage_date": "2026-06-07",
+      "net_cost": 2849.13
+    },
+    {
+      "usage_date": "2026-06-08",
+      "net_cost": 2846.78
+    },
+    {
+      "usage_date": "2026-06-09",
+      "net_cost": 2377.28
+    },
+    {
+      "usage_date": "2026-06-10",
+      "net_cost": 3911.33
+    },
+    {
+      "usage_date": "2026-06-11",
+      "net_cost": 2780.11
+    },
+    {
+      "usage_date": "2026-06-12",
+      "net_cost": 3113.42
+    },
+    {
+      "usage_date": "2026-06-13",
+      "net_cost": 1893.02
+    },
+    {
+      "usage_date": "2026-06-14",
+      "net_cost": 3177.84
+    },
+    {
+      "usage_date": "2026-06-15",
+      "net_cost": 3453.66
+    },
+    {
+      "usage_date": "2026-06-16",
+      "net_cost": 3930.67
+    },
+    {
+      "usage_date": "2026-06-17",
+      "net_cost": 3217.71
+    },
+    {
+      "usage_date": "2026-06-18",
+      "net_cost": 4365.78
+    },
+    {
+      "usage_date": "2026-06-19",
+      "net_cost": 3263.09
+    },
+    {
+      "usage_date": "2026-06-20",
+      "net_cost": 2686.83
+    },
+    {
+      "usage_date": "2026-06-21",
+      "net_cost": 2850.7
+    },
+    {
+      "usage_date": "2026-06-22",
+      "net_cost": 3183.98
+    },
+    {
+      "usage_date": "2026-06-23",
+      "net_cost": 4380.84
+    },
+    {
+      "usage_date": "2026-06-24",
+      "net_cost": 3762.75
+    }
+  ],
+  "spend_by_service": [
+    {
+      "service": "Compute Engine",
+      "net_cost": 128457.09,
+      "pct_of_total": 51.4
+    },
+    {
+      "service": "BigQuery",
+      "net_cost": 52586.16,
+      "pct_of_total": 21.0
+    },
+    {
+      "service": "Cloud SQL",
+      "net_cost": 35727.03,
+      "pct_of_total": 14.3
+    },
+    {
+      "service": "Kubernetes Engine",
+      "net_cost": 23404.83,
+      "pct_of_total": 9.4
+    },
+    {
+      "service": "Cloud Storage",
+      "net_cost": 9332.17,
+      "pct_of_total": 3.7
+    },
+    {
+      "service": "Cloud Functions",
+      "net_cost": 564.08,
+      "pct_of_total": 0.2
+    }
+  ],
+  "spend_by_project": [
+    {
+      "project_id": "ml-training",
+      "team": "Data Science",
+      "net_cost": 53853.03
+    },
+    {
+      "project_id": "staging-env",
+      "team": "Engineering",
+      "net_cost": 42557.92
+    },
+    {
+      "project_id": "analytics-warehouse",
+      "team": "Data",
+      "net_cost": 39903.14
+    },
+    {
+      "project_id": "data-pipeline-prod",
+      "team": "Data",
+      "net_cost": 39007.69
+    },
+    {
+      "project_id": "internal-tools",
+      "team": "Operations",
+      "net_cost": 37543.12
+    },
+    {
+      "project_id": "prod-web-platform",
+      "team": "Engineering",
+      "net_cost": 37206.46
+    }
+  ],
+  "top_skus": [
+    {
+      "service": "Compute Engine",
+      "sku": "N2 Instance Core running",
+      "net_cost": 109621.63,
+      "total_usage": 104128.7,
+      "usage_unit": "hour"
+    },
+    {
+      "service": "BigQuery",
+      "sku": "Analysis Slots",
+      "net_cost": 51122.73,
+      "total_usage": 73573.9,
+      "usage_unit": "slot hour"
+    },
+    {
+      "service": "Cloud SQL",
+      "sku": "DB Standard Core",
+      "net_cost": 29293.99,
+      "total_usage": 57768.8,
+      "usage_unit": "hour"
+    },
+    {
+      "service": "Kubernetes Engine",
+      "sku": "Autopilot Pod vCPU",
+      "net_cost": 19350.66,
+      "total_usage": 45239.9,
+      "usage_unit": "hour"
+    },
+    {
+      "service": "Compute Engine",
+      "sku": "N2 Instance Ram running",
+      "net_cost": 15852.3,
+      "total_usage": 40671.1,
+      "usage_unit": "gibibyte hour"
+    },
+    {
+      "service": "Cloud Storage",
+      "sku": "Network Egress",
+      "net_cost": 7303.53,
+      "total_usage": 28286.7,
+      "usage_unit": "gibibyte"
+    },
+    {
+      "service": "Cloud SQL",
+      "sku": "DB Standard RAM",
+      "net_cost": 5574.82,
+      "total_usage": 25599.1,
+      "usage_unit": "gibibyte hour"
+    },
+    {
+      "service": "Kubernetes Engine",
+      "sku": "Cluster Management Fee",
+      "net_cost": 4054.17,
+      "total_usage": 19528.5,
+      "usage_unit": "hour"
+    },
+    {
+      "service": "Compute Engine",
+      "sku": "Storage PD Capacity",
+      "net_cost": 2983.17,
+      "total_usage": 17106.1,
+      "usage_unit": "gibibyte month"
+    },
+    {
+      "service": "Cloud Storage",
+      "sku": "Standard Storage US",
+      "net_cost": 1891.8,
+      "total_usage": 14701.3,
+      "usage_unit": "gibibyte month"
+    }
+  ],
+  "spend_moving_avg": [
+    {
+      "usage_date": "2026-03-27",
+      "net_cost": 3415.44,
+      "moving_avg_7d": 3415.44
+    },
+    {
+      "usage_date": "2026-03-28",
+      "net_cost": 2058.47,
+      "moving_avg_7d": 2736.95
+    },
+    {
+      "usage_date": "2026-03-29",
+      "net_cost": 2279.18,
+      "moving_avg_7d": 2584.36
+    },
+    {
+      "usage_date": "2026-03-30",
+      "net_cost": 2779.71,
+      "moving_avg_7d": 2633.2
+    },
+    {
+      "usage_date": "2026-03-31",
+      "net_cost": 2600.72,
+      "moving_avg_7d": 2626.7
+    },
+    {
+      "usage_date": "2026-04-01",
+      "net_cost": 2444.13,
+      "moving_avg_7d": 2596.27
+    },
+    {
+      "usage_date": "2026-04-02",
+      "net_cost": 2070.07,
+      "moving_avg_7d": 2521.1
+    },
+    {
+      "usage_date": "2026-04-03",
+      "net_cost": 3016.3,
+      "moving_avg_7d": 2464.08
+    },
+    {
+      "usage_date": "2026-04-04",
+      "net_cost": 1266.49,
+      "moving_avg_7d": 2350.94
+    },
+    {
+      "usage_date": "2026-04-05",
+      "net_cost": 2590.83,
+      "moving_avg_7d": 2395.46
+    },
+    {
+      "usage_date": "2026-04-06",
+      "net_cost": 2275.23,
+      "moving_avg_7d": 2323.4
+    },
+    {
+      "usage_date": "2026-04-07",
+      "net_cost": 2259.45,
+      "moving_avg_7d": 2274.64
+    },
+    {
+      "usage_date": "2026-04-08",
+      "net_cost": 2832.91,
+      "moving_avg_7d": 2330.18
+    },
+    {
+      "usage_date": "2026-04-09",
+      "net_cost": 2905.31,
+      "moving_avg_7d": 2449.5
+    },
+    {
+      "usage_date": "2026-04-10",
+      "net_cost": 2394.63,
+      "moving_avg_7d": 2360.69
+    },
+    {
+      "usage_date": "2026-04-11",
+      "net_cost": 2194.6,
+      "moving_avg_7d": 2493.28
+    },
+    {
+      "usage_date": "2026-04-12",
+      "net_cost": 2489.84,
+      "moving_avg_7d": 2478.85
+    },
+    {
+      "usage_date": "2026-04-13",
+      "net_cost": 2710.83,
+      "moving_avg_7d": 2541.08
+    },
+    {
+      "usage_date": "2026-04-14",
+      "net_cost": 2734.12,
+      "moving_avg_7d": 2608.89
+    },
+    {
+      "usage_date": "2026-04-15",
+      "net_cost": 2629.38,
+      "moving_avg_7d": 2579.82
+    },
+    {
+      "usage_date": "2026-04-16",
+      "net_cost": 2833.64,
+      "moving_avg_7d": 2569.58
+    },
+    {
+      "usage_date": "2026-04-17",
+      "net_cost": 3307.52,
+      "moving_avg_7d": 2699.99
+    },
+    {
+      "usage_date": "2026-04-18",
+      "net_cost": 2069.01,
+      "moving_avg_7d": 2682.05
+    },
+    {
+      "usage_date": "2026-04-19",
+      "net_cost": 2353.8,
+      "moving_avg_7d": 2662.62
+    },
+    {
+      "usage_date": "2026-04-20",
+      "net_cost": 2360.03,
+      "moving_avg_7d": 2612.5
+    },
+    {
+      "usage_date": "2026-04-21",
+      "net_cost": 2682.22,
+      "moving_avg_7d": 2605.09
+    },
+    {
+      "usage_date": "2026-04-22",
+      "net_cost": 2437.29,
+      "moving_avg_7d": 2577.65
+    },
+    {
+      "usage_date": "2026-04-23",
+      "net_cost": 3979.96,
+      "moving_avg_7d": 2741.41
+    },
+    {
+      "usage_date": "2026-04-24",
+      "net_cost": 2099.88,
+      "moving_avg_7d": 2568.88
+    },
+    {
+      "usage_date": "2026-04-25",
+      "net_cost": 2571.43,
+      "moving_avg_7d": 2640.66
+    },
+    {
+      "usage_date": "2026-04-26",
+      "net_cost": 2686.25,
+      "moving_avg_7d": 2688.15
+    },
+    {
+      "usage_date": "2026-04-27",
+      "net_cost": 2492.01,
+      "moving_avg_7d": 2707.01
+    },
+    {
+      "usage_date": "2026-04-28",
+      "net_cost": 2119.57,
+      "moving_avg_7d": 2626.63
+    },
+    {
+      "usage_date": "2026-04-29",
+      "net_cost": 3911.65,
+      "moving_avg_7d": 2837.25
+    },
+    {
+      "usage_date": "2026-04-30",
+      "net_cost": 2175.96,
+      "moving_avg_7d": 2579.54
+    },
+    {
+      "usage_date": "2026-05-01",
+      "net_cost": 1882.54,
+      "moving_avg_7d": 2548.49
+    },
+    {
+      "usage_date": "2026-05-02",
+      "net_cost": 1733.54,
+      "moving_avg_7d": 2428.79
+    },
+    {
+      "usage_date": "2026-05-03",
+      "net_cost": 1536.12,
+      "moving_avg_7d": 2264.48
+    },
+    {
+      "usage_date": "2026-05-04",
+      "net_cost": 2950.97,
+      "moving_avg_7d": 2330.05
+    },
+    {
+      "usage_date": "2026-05-05",
+      "net_cost": 1509.53,
+      "moving_avg_7d": 2242.9
+    },
+    {
+      "usage_date": "2026-05-06",
+      "net_cost": 2682.36,
+      "moving_avg_7d": 2067.29
+    },
+    {
+      "usage_date": "2026-05-07",
+      "net_cost": 2890.24,
+      "moving_avg_7d": 2169.33
+    },
+    {
+      "usage_date": "2026-05-08",
+      "net_cost": 1623.79,
+      "moving_avg_7d": 2132.36
+    },
+    {
+      "usage_date": "2026-05-09",
+      "net_cost": 1718.29,
+      "moving_avg_7d": 2130.19
+    },
+    {
+      "usage_date": "2026-05-10",
+      "net_cost": 2139.0,
+      "moving_avg_7d": 2216.31
+    },
+    {
+      "usage_date": "2026-05-11",
+      "net_cost": 2618.0,
+      "moving_avg_7d": 2168.75
+    },
+    {
+      "usage_date": "2026-05-12",
+      "net_cost": 2769.39,
+      "moving_avg_7d": 2348.72
+    },
+    {
+      "usage_date": "2026-05-13",
+      "net_cost": 3759.26,
+      "moving_avg_7d": 2502.57
+    },
+    {
+      "usage_date": "2026-05-14",
+      "net_cost": 2919.93,
+      "moving_avg_7d": 2506.81
+    },
+    {
+      "usage_date": "2026-05-15",
+      "net_cost": 4635.64,
+      "moving_avg_7d": 2937.07
+    },
+    {
+      "usage_date": "2026-05-16",
+      "net_cost": 3884.28,
+      "moving_avg_7d": 3246.5
+    },
+    {
+      "usage_date": "2026-05-17",
+      "net_cost": 2233.16,
+      "moving_avg_7d": 3259.95
+    },
+    {
+      "usage_date": "2026-05-18",
+      "net_cost": 3415.39,
+      "moving_avg_7d": 3373.87
+    },
+    {
+      "usage_date": "2026-05-19",
+      "net_cost": 4082.74,
+      "moving_avg_7d": 3561.49
+    },
+    {
+      "usage_date": "2026-05-20",
+      "net_cost": 3333.6,
+      "moving_avg_7d": 3500.68
+    },
+    {
+      "usage_date": "2026-05-21",
+      "net_cost": 2615.2,
+      "moving_avg_7d": 3457.14
+    },
+    {
+      "usage_date": "2026-05-22",
+      "net_cost": 1747.63,
+      "moving_avg_7d": 3044.57
+    },
+    {
+      "usage_date": "2026-05-23",
+      "net_cost": 2015.11,
+      "moving_avg_7d": 2777.55
+    },
+    {
+      "usage_date": "2026-05-24",
+      "net_cost": 1663.56,
+      "moving_avg_7d": 2696.17
+    },
+    {
+      "usage_date": "2026-05-25",
+      "net_cost": 2827.94,
+      "moving_avg_7d": 2612.25
+    },
+    {
+      "usage_date": "2026-05-26",
+      "net_cost": 3485.21,
+      "moving_avg_7d": 2526.89
+    },
+    {
+      "usage_date": "2026-05-27",
+      "net_cost": 2815.43,
+      "moving_avg_7d": 2452.87
+    },
+    {
+      "usage_date": "2026-05-28",
+      "net_cost": 3711.41,
+      "moving_avg_7d": 2609.47
+    },
+    {
+      "usage_date": "2026-05-29",
+      "net_cost": 2875.79,
+      "moving_avg_7d": 2770.63
+    },
+    {
+      "usage_date": "2026-05-30",
+      "net_cost": 2544.73,
+      "moving_avg_7d": 2846.29
+    },
+    {
+      "usage_date": "2026-05-31",
+      "net_cost": 1820.92,
+      "moving_avg_7d": 2868.77
+    },
+    {
+      "usage_date": "2026-06-01",
+      "net_cost": 3264.8,
+      "moving_avg_7d": 2931.18
+    },
+    {
+      "usage_date": "2026-06-02",
+      "net_cost": 3794.86,
+      "moving_avg_7d": 2975.42
+    },
+    {
+      "usage_date": "2026-06-03",
+      "net_cost": 3232.09,
+      "moving_avg_7d": 3034.94
+    },
+    {
+      "usage_date": "2026-06-04",
+      "net_cost": 3324.0,
+      "moving_avg_7d": 2979.6
+    },
+    {
+      "usage_date": "2026-06-05",
+      "net_cost": 3131.35,
+      "moving_avg_7d": 3016.11
+    },
+    {
+      "usage_date": "2026-06-06",
+      "net_cost": 2810.78,
+      "moving_avg_7d": 3054.11
+    },
+    {
+      "usage_date": "2026-06-07",
+      "net_cost": 2849.13,
+      "moving_avg_7d": 3201.0
+    },
+    {
+      "usage_date": "2026-06-08",
+      "net_cost": 2846.78,
+      "moving_avg_7d": 3141.28
+    },
+    {
+      "usage_date": "2026-06-09",
+      "net_cost": 2377.28,
+      "moving_avg_7d": 2938.77
+    },
+    {
+      "usage_date": "2026-06-10",
+      "net_cost": 3911.33,
+      "moving_avg_7d": 3035.81
+    },
+    {
+      "usage_date": "2026-06-11",
+      "net_cost": 2780.11,
+      "moving_avg_7d": 2958.11
+    },
+    {
+      "usage_date": "2026-06-12",
+      "net_cost": 3113.42,
+      "moving_avg_7d": 2955.55
+    },
+    {
+      "usage_date": "2026-06-13",
+      "net_cost": 1893.02,
+      "moving_avg_7d": 2824.44
+    },
+    {
+      "usage_date": "2026-06-14",
+      "net_cost": 3177.84,
+      "moving_avg_7d": 2871.4
+    },
+    {
+      "usage_date": "2026-06-15",
+      "net_cost": 3453.66,
+      "moving_avg_7d": 2958.09
+    },
+    {
+      "usage_date": "2026-06-16",
+      "net_cost": 3930.67,
+      "moving_avg_7d": 3180.01
+    },
+    {
+      "usage_date": "2026-06-17",
+      "net_cost": 3217.71,
+      "moving_avg_7d": 3080.92
+    },
+    {
+      "usage_date": "2026-06-18",
+      "net_cost": 4365.78,
+      "moving_avg_7d": 3307.44
+    },
+    {
+      "usage_date": "2026-06-19",
+      "net_cost": 3263.09,
+      "moving_avg_7d": 3328.83
+    },
+    {
+      "usage_date": "2026-06-20",
+      "net_cost": 2686.83,
+      "moving_avg_7d": 3442.23
+    },
+    {
+      "usage_date": "2026-06-21",
+      "net_cost": 2850.7,
+      "moving_avg_7d": 3395.49
+    },
+    {
+      "usage_date": "2026-06-22",
+      "net_cost": 3183.98,
+      "moving_avg_7d": 3356.97
+    },
+    {
+      "usage_date": "2026-06-23",
+      "net_cost": 4380.84,
+      "moving_avg_7d": 3421.28
+    },
+    {
+      "usage_date": "2026-06-24",
+      "net_cost": 3762.75,
+      "moving_avg_7d": 3499.14
+    }
+  ],
+  "anomalies": [
+    {
+      "usage_date": "2026-05-15",
+      "net_cost": 4635.64,
+      "mean_cost": 2778.57,
+      "upper_threshold": 4196.01
+    },
+    {
+      "usage_date": "2026-06-18",
+      "net_cost": 4365.78,
+      "mean_cost": 2778.57,
+      "upper_threshold": 4196.01
+    },
+    {
+      "usage_date": "2026-06-23",
+      "net_cost": 4380.84,
+      "mean_cost": 2778.57,
+      "upper_threshold": 4196.01
+    }
+  ],
+  "spend_by_region": [
+    {
+      "region": "us-east1",
+      "net_cost": 67612.95
+    },
+    {
+      "region": "asia-south1",
+      "net_cost": 61745.77
+    },
+    {
+      "region": "us-central1",
+      "net_cost": 60850.93
+    },
+    {
+      "region": "europe-west1",
+      "net_cost": 59861.71
+    }
+  ],
+  "credits_by_service": [
+    {
+      "service": "Compute Engine",
+      "gross_cost": 133424.81,
+      "credits": -4967.71,
+      "net_cost": 128457.09
+    },
+    {
+      "service": "BigQuery",
+      "gross_cost": 54467.92,
+      "credits": -1881.77,
+      "net_cost": 52586.16
+    },
+    {
+      "service": "Cloud SQL",
+      "gross_cost": 37206.2,
+      "credits": -1479.17,
+      "net_cost": 35727.03
+    },
+    {
+      "service": "Kubernetes Engine",
+      "gross_cost": 24311.79,
+      "credits": -906.96,
+      "net_cost": 23404.83
+    },
+    {
+      "service": "Cloud Storage",
+      "gross_cost": 9740.29,
+      "credits": -408.12,
+      "net_cost": 9332.17
+    },
+    {
+      "service": "Cloud Functions",
+      "gross_cost": 587.34,
+      "credits": -23.26,
+      "net_cost": 564.08
+    }
+  ]
+}
